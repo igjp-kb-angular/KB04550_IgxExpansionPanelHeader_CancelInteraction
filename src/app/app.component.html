@@ -1,0 +1,32 @@
+<div class="my_wrapper">
+  <p>デフォルトの動作</p>
+  <igx-expansion-panel>
+    <igx-expansion-panel-header>
+      <igx-expansion-panel-title>
+        枕草子
+      </igx-expansion-panel-title>
+      <igx-expansion-panel-description>
+        作者: 清少納言
+      </igx-expansion-panel-description>
+    </igx-expansion-panel-header>
+    <igx-expansion-panel-body>
+      春は、あけぼの。やうやう白くなりゆく、山ぎは少し明りて、紫だちたる雲のほそくたなびきたる。
+    </igx-expansion-panel-body>
+  </igx-expansion-panel>
+</div>
+<div class="my_wrapper">
+  <p>onInteractionイベントをキャンセルすると、クリックしても展開しなくなる。</p>
+  <igx-expansion-panel>
+    <igx-expansion-panel-header (onInteraction)="handleInteraction($event)">
+      <igx-expansion-panel-title>
+        枕草子
+      </igx-expansion-panel-title>
+      <igx-expansion-panel-description>
+        作者: 清少納言
+      </igx-expansion-panel-description>
+    </igx-expansion-panel-header>
+    <igx-expansion-panel-body>
+      春は、あけぼの。やうやう白くなりゆく、山ぎは少し明りて、紫だちたる雲のほそくたなびきたる。
+    </igx-expansion-panel-body>
+  </igx-expansion-panel>
+</div>
