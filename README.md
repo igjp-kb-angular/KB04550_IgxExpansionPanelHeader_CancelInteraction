@@ -1,27 +1,27 @@
-# Kb4550App1
+# [Ignite UI for Angular 10.2 新機能] IgxExpansionPanelHeaderのonInteractionイベントがキャンセル可能になりました。
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 10.1.7.
+IgxExpansionPanel のヘッダーをクリックしても、パネルが展開しないようにするサンプルです。
 
-## Development server
+ヘッダー (`igx-expansion-panel-header`) のクリックなどの操作は、キャンセル可能なイベントとして通知されます。
+このイベントの引数 `IExpansionPanelCancelableEventArgs` の `cancel` に `true` を設定すると、展開が抑止されます。
+旧版のイベント名は `onInteraction` でしたが、最新版では `interaction` に変わっています。
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+詳しい解説は、KB 記事「[[Ignite UI for Angular 10.2 新機能] IgxExpansionPanelHeaderのonInteractionイベントがキャンセル可能になりました。](https://kb.jp.infragistics.com/?p=4550)」を参照してください。
 
-## Code scaffolding
+## ポイント
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- [src/app/home/home.ts](src/app/home/home.ts): `interaction` イベントのハンドラーで `event.cancel = true` を設定しています。
+- [src/app/home/home.html](src/app/home/home.html): 既定の動作のパネルと、`interaction` イベントをキャンセルするパネルを並べています。
 
-## Build
+## 実行方法
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory. Use the `--prod` flag for a production build.
+Node.js と npm が必要です。以下のコマンドで実行できます。
 
-## Running unit tests
+```powershell
+npm ci
+npm run dev
+```
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+## ライセンス
 
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via [Protractor](http://www.protractortest.org/).
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI README](https://github.com/angular/angular-cli/blob/master/README.md).
+このリポジトリは Unlicense で公開されています。詳細は [LICENSE](LICENSE) を参照してください。
